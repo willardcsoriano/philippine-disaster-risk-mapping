@@ -1,2 +1,2 @@
 .venv/
-outputs/disaster_risk_outputs_bundle.zip
+outputs/*.zip
