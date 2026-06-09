@@ -25,7 +25,7 @@ The notebook auto-detects its environment. On Colab it mounts Google Drive; loca
 
 [Open in Colab](https://colab.research.google.com/drive/1oHcCQodJH8FKt5zlRURmOWn69-CCxeva?usp=sharing)
 
-Runs end-to-end on a T4 in ~10–15 minutes. Mounts Drive at `/content/drive/MyDrive/disaster_risk_mapping/` for `data/` and `outputs/`. No local setup required.
+Runs end-to-end in ~10–15 minutes. Before running, set the runtime to a T4 GPU: **Runtime → Change runtime type → T4 GPU**. Mounts Drive at `/content/drive/MyDrive/disaster_risk_mapping/` for `data/` and `outputs/`. No local setup required.
 
 **Syncing Colab outputs back to this repo.** After the notebook finishes on Colab, two artifacts need to come back:
 
