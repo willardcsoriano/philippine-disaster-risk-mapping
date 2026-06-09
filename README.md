@@ -23,7 +23,7 @@ The notebook auto-detects its environment. On Colab it mounts Google Drive; loca
 
 ### Option A — Colab (recommended for the full run)
 
-Open in Colab: `<COLAB_URL>`
+[Open in Colab](https://colab.research.google.com/drive/1oHcCQodJH8FKt5zlRURmOWn69-CCxeva?usp=sharing)
 
 Runs end-to-end on a T4 in ~10–15 minutes. Mounts Drive at `/content/drive/MyDrive/disaster_risk_mapping/` for `data/` and `outputs/`. No local setup required.
 
@@ -33,6 +33,8 @@ Runs end-to-end on a T4 in ~10–15 minutes. Mounts Drive at `/content/drive/MyD
 2. **The standalone output files** (CV detection PNGs, charts, CSVs): run the last code cell — **Section 15: Bundle Outputs for Local Sync** — to zip `outputs/` and trigger a browser download. Unzip the archive into the local `outputs/` directory and commit the new files.
 
 ### Option B — Local (VS Code or Jupyter)
+
+> **Hardware requirement:** The tabular analysis (cells 0–16, 27–37) runs on any modern machine with 4 GB RAM. The full notebook requires at least **16 GB RAM** for the YOLO and SAM ViT-Base cells, and a **GPU with 8 GB VRAM** (e.g. RTX 3060, T4) for SAM ViT-Huge. If your machine falls short, use Option A — all committed outputs in `outputs/` were generated on Colab and are already in this repo.
 
 When run locally, data and outputs land in this repo:
 
