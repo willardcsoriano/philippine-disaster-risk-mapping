@@ -78,9 +78,14 @@ If your machine is below the middle tier, Option A (Colab) is the correct path.
 
 ```
 notebook/philippine_disaster_risk_mapping.ipynb   the analysis
-data/                                             raw CCHAIN CSVs            (gitignored)
-outputs/                                          generated artifacts        (gitignored)
-.venv/                          local Python environment   (gitignored)
+data/                                             raw CCHAIN CSVs
+outputs/
+  philippine_disaster_risk_mapping.pdf            full notebook export
+  maps/                                           folium risk map (HTML + PNG)
+  charts/                                         summary visualizations
+  data/                                           ranked CSVs and findings tables
+  cv/                                             building detection and SAM overlays
+.venv/                                            local Python environment   (gitignored)
 ```
 
 ## Data sources
