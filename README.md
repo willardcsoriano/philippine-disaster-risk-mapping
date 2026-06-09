@@ -27,16 +27,19 @@ Open in Colab: `<COLAB_URL>`
 
 Runs end-to-end on a T4 in ~10–15 minutes. Mounts Drive at `/content/drive/MyDrive/ai4_project/` for `data/` and `outputs/`. No local setup required.
 
+**Syncing Colab outputs back to this repo.** After the notebook finishes on Colab, two artifacts need to come back:
+
+1. **The executed notebook** (with inline figures embedded so GitHub renders them): in Colab, **File → Download → .ipynb**, then replace `notebook/AI4_PITCH_NTBK.ipynb` locally and commit.
+2. **The standalone output files** (CV detection PNGs, charts, CSVs): run the last code cell — **Section 15: Bundle Outputs for Local Sync** — to zip `outputs/` and trigger a browser download. Unzip the archive into the local `outputs/` directory and commit the new files.
+
 ### Option B — Local (VS Code or Jupyter)
 
 When run locally, data and outputs land in this repo:
 
 ```
-data/      raw CSVs downloaded from HDX (populated by cell 2)
-outputs/   generated maps, charts, and CSVs
+data/      raw CSVs downloaded from HDX (already committed)
+outputs/   generated maps, charts, CSVs, and CV overlays (already committed)
 ```
-
-Both directories are gitignored.
 
 **Setup:**
 
