@@ -1,4 +1,4 @@
-# AI4 Pitch — Philippine Disaster Risk Mapping
+# Philippine Disaster Risk Mapping
 
 ## Overview
 
@@ -25,11 +25,11 @@ The notebook auto-detects its environment. On Colab it mounts Google Drive; loca
 
 Open in Colab: `<COLAB_URL>`
 
-Runs end-to-end on a T4 in ~10–15 minutes. Mounts Drive at `/content/drive/MyDrive/ai4_project/` for `data/` and `outputs/`. No local setup required.
+Runs end-to-end on a T4 in ~10–15 minutes. Mounts Drive at `/content/drive/MyDrive/disaster_risk_mapping/` for `data/` and `outputs/`. No local setup required.
 
 **Syncing Colab outputs back to this repo.** After the notebook finishes on Colab, two artifacts need to come back:
 
-1. **The executed notebook** (with inline figures embedded so GitHub renders them): in Colab, **File → Download → .ipynb**, then replace `notebook/AI4_PITCH_NTBK.ipynb` locally and commit.
+1. **The executed notebook** (with inline figures embedded so GitHub renders them): in Colab, **File → Download → .ipynb**, then replace `notebook/philippine_disaster_risk_mapping.ipynb` locally and commit.
 2. **The standalone output files** (CV detection PNGs, charts, CSVs): run the last code cell — **Section 15: Bundle Outputs for Local Sync** — to zip `outputs/` and trigger a browser download. Unzip the archive into the local `outputs/` directory and commit the new files.
 
 ### Option B — Local (VS Code or Jupyter)
@@ -50,7 +50,7 @@ python3 -m venv .venv
     torch ultralytics transformers huggingface_hub
 ```
 
-Open `notebook/AI4_PITCH_NTBK.ipynb` in VS Code, select the `.venv` kernel, then **Run All**.
+Open `notebook/philippine_disaster_risk_mapping.ipynb` in VS Code, select the `.venv` kernel, then **Run All**.
 
 ## What runs locally without a GPU
 
@@ -77,9 +77,9 @@ If your machine is below the middle tier, Option A (Colab) is the correct path.
 ## Repository layout
 
 ```
-notebook/AI4_PITCH_NTBK.ipynb   the analysis
-data/                           raw CCHAIN CSVs            (gitignored)
-outputs/                        generated artifacts        (gitignored)
+notebook/philippine_disaster_risk_mapping.ipynb   the analysis
+data/                                             raw CCHAIN CSVs            (gitignored)
+outputs/                                          generated artifacts        (gitignored)
 .venv/                          local Python environment   (gitignored)
 ```
 
